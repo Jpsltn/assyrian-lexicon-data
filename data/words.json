@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "word": "ܒܝܬܐ",
+    "transliteration": "bayta",
+    "translation_fr": "maison",
+    "category": "vie quotidienne",
+    "audio": "bayta.mp3"
+  },
+  {
+    "id": 2,
+    "word": "ܐܒܐ",
+    "transliteration": "abba",
+    "translation_fr": "père",
+    "category": "famille",
+    "audio": null
+  }
+]
